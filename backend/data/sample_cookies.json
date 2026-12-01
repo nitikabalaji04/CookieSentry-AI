@@ -1,0 +1,58 @@
+{
+  "cookies": [
+    {
+      "name": "session_id",
+      "domain": "demo.example.com",
+      "secure": false,
+      "http_only": false,
+      "same_site": "None",
+      "purpose": "authentication",
+      "is_session": true
+    },
+    {
+      "name": "secure_session",
+      "domain": "demo.example.com",
+      "secure": true,
+      "http_only": true,
+      "same_site": "Strict",
+      "purpose": "authentication",
+      "is_session": true
+    },
+    {
+      "name": "ad_tracker",
+      "domain": "demo.example.com",
+      "secure": true,
+      "http_only": false,
+      "same_site": "Lax",
+      "purpose": "advertising",
+      "is_session": false
+    },
+    {
+      "name": "theme_preference",
+      "domain": "demo.example.com",
+      "secure": true,
+      "http_only": false,
+      "same_site": "Lax",
+      "purpose": "preferences",
+      "is_session": false
+    },
+    {
+      "name": "analytics_id",
+      "domain": "demo.example.com",
+      "secure": true,
+      "http_only": false,
+      "same_site": "Lax",
+      "purpose": "analytics",
+      "is_session": false
+    },
+    {
+      "name": "unknown_token",
+      "domain": "demo.example.com",
+      "secure": true,
+      "http_only": false,
+      "same_site": null,
+      "purpose": null,
+      "is_session": false
+    }
+  ]
+}

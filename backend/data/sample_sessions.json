@@ -1,0 +1,73 @@
+{
+  "events": [
+    {
+      "event_id": "EVT001",
+      "user_id": "user_101",
+      "ip_address": "192.0.2.10",
+      "timestamp": "2026-11-28T10:00:00Z",
+      "event_type": "login_failed"
+    },
+    {
+      "event_id": "EVT002",
+      "user_id": "user_101",
+      "ip_address": "192.0.2.10",
+      "timestamp": "2026-11-28T10:00:30Z",
+      "event_type": "login_failed"
+    },
+    {
+      "event_id": "EVT003",
+      "user_id": "user_101",
+      "ip_address": "192.0.2.10",
+      "timestamp": "2026-11-28T10:01:00Z",
+      "event_type": "login_failed"
+    },
+    {
+      "event_id": "EVT004",
+      "user_id": "user_101",
+      "ip_address": "192.0.2.10",
+      "timestamp": "2026-11-28T10:01:30Z",
+      "event_type": "login_failed"
+    },
+    {
+      "event_id": "EVT005",
+      "user_id": "user_101",
+      "ip_address": "192.0.2.10",
+      "timestamp": "2026-11-28T10:02:00Z",
+      "event_type": "login_failed"
+    },
+    {
+      "event_id": "EVT006",
+      "user_id": "user_101",
+      "session_id": "SESSION_001",
+      "ip_address": "192.0.2.10",
+      "timestamp": "2026-11-28T10:02:30Z",
+      "event_type": "login_success"
+    },
+    {
+      "event_id": "EVT007",
+      "user_id": "user_101",
+      "session_id": "SESSION_001",
+      "ip_address": "192.0.2.20",
+      "timestamp": "2026-11-28T10:03:00Z",
+      "event_type": "resource_access",
+      "resource": "/account/settings"
+    },
+    {
+      "event_id": "EVT008",
+      "user_id": "user_102",
+      "session_id": "SESSION_002",
+      "ip_address": "192.0.2.30",
+      "timestamp": "2026-11-28T10:04:00Z",
+      "event_type": "login_success"
+    },
+    {
+      "event_id": "EVT009",
+      "user_id": "user_102",
+      "session_id": "SESSION_002",
+      "ip_address": "192.0.2.30",
+      "timestamp": "2026-11-28T10:05:00Z",
+      "event_type": "resource_access",
+      "resource": "/dashboard"
+    }
+  ]
+}
