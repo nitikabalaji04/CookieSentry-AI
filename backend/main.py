@@ -3,11 +3,20 @@ from fastapi.middleware.cors import CORSMiddleware
 from routes.cookie_routes import router as cookie_router
 from routes.session_routes import router as session_router
 from routes.investigation_routes import router as investigation_router
+from slowapi import _rate_limit_exceeded_handler
+from slowapi.errors import RateLimitExceeded
+from services.rate_limiter import limiter
 
 app = FastAPI(
     title="CookieSentry AI",
     description="AI-powered Cybersecurity Monitoring Agent",
     version="1.0.0"
+)
+app.state.limiter = limiter
+
+app.add_exception_handler(
+    RateLimitExceeded,
+    _rate_limit_exceeded_handler
 )
 
 # CORS configuration

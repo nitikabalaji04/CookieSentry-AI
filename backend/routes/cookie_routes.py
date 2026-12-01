@@ -2,15 +2,18 @@ from fastapi import APIRouter
 from models.cookie_model import CookieAnalysisRequest
 from services.cookie_analyzer import analyze_cookie
 from services.privacy_analyzer import analyze_privacy
+from fastapi import Request
+from services.rate_limiter import limiter
 
 router = APIRouter(prefix="/api/cookies", tags=["Cookie Analysis"])
 
 
 @router.post("/analyze")
-def analyze_cookies(request: CookieAnalysisRequest):
+@limiter.limit("30/minute")
+def analyze_cookies(request: Request, payload: CookieAnalysisRequest):
     results = []
 
-    for cookie in request.cookies:
+    for cookie in payload.cookies:
         security = analyze_cookie(cookie)
         privacy = analyze_privacy(cookie)
 
